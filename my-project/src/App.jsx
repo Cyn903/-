@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import LandingPage from "./LandingPage";
 import Login from "./Login";
 import SignUp from "./SignUp";
-import Forgotyourpassword from "./Forgotyourpassword"; 
+import ForgotYourPassword from "./ForgotYourPassword";
 
 function App() {
   return (
@@ -11,7 +11,7 @@ function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<SignUp />} />
-        <Route path="/forgot-password" element={<Forgotyourpassword />} />
+        <Route path="/forgot-password" element={<ForgotYourPassword />} />
       </Routes>
     </Router>
   );
